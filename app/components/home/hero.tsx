@@ -5,7 +5,7 @@ export default function HeroSection() {
   const router = useRouter();
 
   return (
-    <section className="bg-blue-600 text-white py-20 text-center">
+    <section className="bg-yellow-600 text-white py-20 text-center">
       <h1 className="text-4xl font-bold mb-4">
         Tech-enabled Laundry & Dry-Cleaning
       </h1>

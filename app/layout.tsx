@@ -31,9 +31,17 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <UserProvider>
-          <Header />
-          {children}
-          <Footer />
+          {/* Flex container to push footer to bottom */}
+          <div className="flex flex-col min-h-screen">
+            {/* Fixed header */}
+            <Header />
+
+            {/* Main content */}
+            <main className="flex-1 pt-10">{children}</main>
+
+            {/* Footer always at bottom */}
+            <Footer />
+          </div>
         </UserProvider>
       </body>
     </html>
